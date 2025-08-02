@@ -1,0 +1,16 @@
+/* 🌄 Streamlit Background Styling */
+.stApp {
+    background: 
+        linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+        url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuub7bPwq6yP3A8mkX6z3cUQG6XD-n_olvHQ&s") no-repeat center center fixed;
+    background-size: cover;
+    background-color: #111;
+    color: #f0f0f0;
+}
+
+/* Optional: make Streamlit containers slightly transparent */
+.block-container {
+    background-color: rgba(0, 0, 0, 0.3);
+    padding: 2rem;
+    border-radius: 12px;
+}
